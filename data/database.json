@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "email": "alex@gmail.com",
+      "projects": [
+        {
+          "id": 1,
+          "title": "CLI Tool",
+          "description": "Build project manager system",
+          "due_date": "2026-07-01",
+          "tasks": [
+            {
+              "id": 1,
+              "title": "Create CLI structure",
+              "assigned_to": "Alex",
+              "status": "Completed"
+            },
+            {
+              "id": 2,
+              "title": "Add JSON persistence",
+              "assigned_to": "Alex",
+              "status": "Pending"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Portfolio",
+          "description": "Personal website",
+          "due_date": "2026-08-01",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mary",
+      "email": "mary@gmail.com",
+      "projects": [
+        {
+          "id": 3,
+          "title": "Task Manager App",
+          "description": "Simple productivity tool",
+          "due_date": "2026-09-01",
+          "tasks": [
+            {
+              "id": 3,
+              "title": "Design UI structure",
+              "assigned_to": "Mary",
+              "status": "Pending"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
